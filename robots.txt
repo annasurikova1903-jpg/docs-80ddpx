@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reference-aazczk.lapinandwolf.co.nz/sitemap.xml
